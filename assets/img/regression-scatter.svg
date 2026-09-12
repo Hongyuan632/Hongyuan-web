@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Scatter plot with a fitted regression line">
+  <defs>
+    <linearGradient id="rs-bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#0e1117"/>
+      <stop offset="1" stop-color="#05060a"/>
+    </linearGradient>
+    <pattern id="rs-grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0 L0 0 0 80" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="rs-fit" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.3"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#rs-bg)"/>
+  <rect x="150" y="150" width="1300" height="680" fill="url(#rs-grid)"/>
+
+  <g stroke="#ffffff" stroke-opacity="0.28" stroke-width="1">
+    <line x1="150" y1="830" x2="1450" y2="830"/>
+    <line x1="150" y1="830" x2="150" y2="150"/>
+  </g>
+
+  <g fill="#ffffff">
+    <circle cx="250" cy="742" r="6" opacity="0.62"/>
+    <circle cx="312" cy="706" r="5" opacity="0.5"/>
+    <circle cx="366" cy="760" r="7" opacity="0.7"/>
+    <circle cx="418" cy="662" r="5.4" opacity="0.55"/>
+    <circle cx="470" cy="690" r="6.6" opacity="0.68"/>
+    <circle cx="524" cy="612" r="5" opacity="0.5"/>
+    <circle cx="578" cy="648" r="7.4" opacity="0.75"/>
+    <circle cx="632" cy="566" r="5.8" opacity="0.58"/>
+    <circle cx="690" cy="596" r="6.2" opacity="0.64"/>
+    <circle cx="744" cy="528" r="5.2" opacity="0.52"/>
+    <circle cx="800" cy="556" r="7.6" opacity="0.78"/>
+    <circle cx="856" cy="470" r="6" opacity="0.6"/>
+    <circle cx="910" cy="500" r="5.6" opacity="0.56"/>
+    <circle cx="968" cy="424" r="7" opacity="0.72"/>
+    <circle cx="1022" cy="452" r="5.4" opacity="0.54"/>
+    <circle cx="1078" cy="382" r="6.4" opacity="0.66"/>
+    <circle cx="1134" cy="404" r="5.8" opacity="0.58"/>
+    <circle cx="1188" cy="336" r="7.2" opacity="0.74"/>
+    <circle cx="1246" cy="356" r="5.2" opacity="0.52"/>
+    <circle cx="1302" cy="292" r="6.8" opacity="0.7"/>
+    <circle cx="1360" cy="316" r="5.6" opacity="0.56"/>
+  </g>
+
+  <g stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.6" stroke-dasharray="10 8">
+    <line x1="200" y1="748" x2="1400" y2="296"/>
+    <line x1="200" y1="668" x2="1400" y2="216"/>
+  </g>
+  <path d="M200 708 L1400 256" stroke="url(#rs-fit)" stroke-width="3" stroke-linecap="round"/>
+
+  <g fill="#ffffff" fill-opacity="0.6" font-family="monospace" font-size="24" letter-spacing="4">
+    <text x="1352" y="886">X</text>
+    <text x="112" y="180" transform="rotate(-90 112 180)">Y</text>
+    <text x="1150" y="228">FITTED</text>
+  </g>
+</svg>

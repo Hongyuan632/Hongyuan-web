@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Report page with a figure and caption">
+  <defs>
+    <linearGradient id="rf-bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#0e1117"/>
+      <stop offset="1" stop-color="#05060a"/>
+    </linearGradient>
+    <pattern id="rf-grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0 L0 0 0 60" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="rf-area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1200" fill="url(#rf-bg)"/>
+  <rect x="180" y="80" width="1240" height="1040" rx="8" fill="#0b0d11" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.6"/>
+
+  <g fill="#ffffff" fill-opacity="0.7" font-family="monospace" font-size="26" letter-spacing="5">
+    <text x="240" y="170">QUANTITATIVE REPORT</text>
+  </g>
+  <line x1="240" y1="200" x2="1360" y2="200" stroke="#ffffff" stroke-opacity="0.18"/>
+  <g fill="#ffffff" fill-opacity="0.26">
+    <rect x="240" y="228" width="620" height="14"/>
+    <rect x="240" y="258" width="420" height="14"/>
+  </g>
+
+  <rect x="240" y="320" width="1120" height="520" fill="url(#rf-grid)" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <path d="M260 780 L380 700 L500 726 L620 626 L740 664 L860 552 L980 588 L1100 470 L1220 508 L1340 400 L1340 800 L260 800 Z"
+        fill="url(#rf-area)"/>
+  <path d="M260 780 L380 700 L500 726 L620 626 L740 664 L860 552 L980 588 L1100 470 L1220 508 L1340 400"
+        fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="2.6" stroke-linejoin="round"/>
+  <g stroke="#ffffff" stroke-opacity="0.14" stroke-width="1">
+    <line x1="260" y1="680" x2="1340" y2="680"/>
+    <line x1="260" y1="560" x2="1340" y2="560"/>
+    <line x1="260" y1="440" x2="1340" y2="440"/>
+  </g>
+  <line x1="240" y1="800" x2="1360" y2="800" stroke="#ffffff" stroke-opacity="0.28"/>
+
+  <g fill="#ffffff" fill-opacity="0.42" font-family="monospace" font-size="20" letter-spacing="3">
+    <text x="240" y="856">FIGURE 1 — MODEL OUTPUT WITH UNCERTAINTY</text>
+    <text x="240" y="890">SOURCE: PUBLIC DATASET · N = 12,480 · SEED = 42</text>
+  </g>
+
+  <g stroke="#ffffff" stroke-opacity="0.12" stroke-width="1">
+    <line x1="240" y1="960" x2="1360" y2="960"/>
+    <line x1="240" y1="1010" x2="1360" y2="1010"/>
+    <line x1="240" y1="1060" x2="1360" y2="1060"/>
+  </g>
+  <g fill="#ffffff" fill-opacity="0.3">
+    <rect x="240" y="916" width="300" height="12"/>
+    <rect x="240" y="976" width="520" height="12"/>
+    <rect x="240" y="1026" width="420" height="12"/>
+  </g>
+</svg>

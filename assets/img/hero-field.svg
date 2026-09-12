@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1200" width="1920" height="1200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Abstract data field with a trend curve">
+  <defs>
+    <radialGradient id="hf-bg" cx="0.62" cy="0.38" r="0.78">
+      <stop offset="0" stop-color="#161a22"/>
+      <stop offset="0.5" stop-color="#0a0c11"/>
+      <stop offset="1" stop-color="#040405"/>
+    </radialGradient>
+    <pattern id="hf-grid-sm" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0 L0 0 0 24" fill="none" stroke="#ffffff" stroke-opacity="0.022" stroke-width="1"/>
+    </pattern>
+    <pattern id="hf-grid" width="120" height="120" patternUnits="userSpaceOnUse">
+      <path d="M120 0 L0 0 0 120" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="hf-curve" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.78"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.22"/>
+    </linearGradient>
+    <radialGradient id="hf-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#dce8fa" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#dce8fa" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="hf-soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <radialGradient id="hf-vig" cx="0.5" cy="0.45" r="0.82">
+      <stop offset="0.4" stop-color="#040405" stop-opacity="0"/>
+      <stop offset="1" stop-color="#040405" stop-opacity="0.95"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1920" height="1200" fill="url(#hf-bg)"/>
+  <rect width="1920" height="1200" fill="url(#hf-grid-sm)"/>
+  <rect width="1920" height="1200" fill="url(#hf-grid)"/>
+
+  <ellipse cx="1300" cy="520" rx="440" ry="250" fill="url(#hf-glow)" filter="url(#hf-soft)"/>
+
+  <line x1="120" y1="952" x2="1800" y2="952" stroke="#ffffff" stroke-opacity="0.16"/>
+  <line x1="120" y1="700" x2="1800" y2="700" stroke="#ffffff" stroke-opacity="0.07"/>
+
+  <path d="M120 940 C420 930 560 700 760 640 C960 580 1120 700 1300 520 C1460 360 1640 330 1800 300"
+        fill="none" stroke="url(#hf-curve)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M120 1000 C420 992 600 846 800 806 C1000 766 1180 846 1360 706 C1520 580 1660 566 1800 552"
+        fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2"/>
+
+  <g fill="#ffffff">
+    <circle cx="300" cy="928" r="4" opacity="0.5"/>
+    <circle cx="470" cy="852" r="3" opacity="0.42"/>
+    <circle cx="640" cy="716" r="4.4" opacity="0.6"/>
+    <circle cx="820" cy="636" r="3.2" opacity="0.45"/>
+    <circle cx="980" cy="612" r="4.6" opacity="0.72"/>
+    <circle cx="1160" cy="596" r="3" opacity="0.4"/>
+    <circle cx="1330" cy="486" r="4.2" opacity="0.62"/>
+    <circle cx="1520" cy="368" r="3.4" opacity="0.48"/>
+    <circle cx="1700" cy="322" r="4" opacity="0.58"/>
+  </g>
+
+  <g stroke="#ffffff" stroke-opacity="0.22" stroke-width="1">
+    <line x1="980" y1="612" x2="980" y2="952"/>
+    <line x1="1330" y1="486" x2="1330" y2="952"/>
+    <line x1="1700" y1="322" x2="1700" y2="952"/>
+  </g>
+
+  <rect width="1920" height="1200" fill="url(#hf-vig)"/>
+</svg>

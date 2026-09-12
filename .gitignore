@@ -1,0 +1,26 @@
+# --- OS / editor junk ---
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+
+# --- Local files that are not part of the website ---
+tk.csv
+.claude.json
+.condarc
+.gitconfig
+.lesshst
+.appletviewer
+.site-check.tmp
+elite_ipc1
+elite_ipc2
+
+# --- Build output from make_fhy_web.ps1 ---
+fhy_web/
+fhy_web.zip
+
+# --- Local QA screenshots (not referenced by the site) ---
+screenshots/
+
+# --- Logs ---
+*.log

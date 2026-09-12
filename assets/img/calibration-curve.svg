@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Calibration curve against a perfect-calibration reference line">
+  <defs>
+    <linearGradient id="cc-bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#0e1117"/>
+      <stop offset="1" stop-color="#05060a"/>
+    </linearGradient>
+    <pattern id="cc-grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0 L0 0 0 80" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="cc-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#cc-bg)"/>
+  <rect x="200" y="180" width="1200" height="650" fill="url(#cc-grid)"/>
+
+  <g stroke="#ffffff" stroke-opacity="0.28" stroke-width="1">
+    <line x1="200" y1="830" x2="1400" y2="830"/>
+    <line x1="200" y1="830" x2="200" y2="180"/>
+  </g>
+
+  <line x1="200" y1="830" x2="1400" y2="180" stroke="#ffffff" stroke-opacity="0.34"
+        stroke-width="1.6" stroke-dasharray="12 10"/>
+
+  <path d="M210 826 C420 720 560 640 760 540 C960 440 1120 350 1390 200"
+        fill="none" stroke="url(#cc-line)" stroke-width="3" stroke-linecap="round"/>
+
+  <g stroke="#ffffff" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="6 6">
+    <line x1="500" y1="700" x2="500" y2="830"/>
+    <line x1="800" y1="510" x2="800" y2="830"/>
+    <line x1="1100" y1="330" x2="1100" y2="830"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="500" cy="700" r="6" opacity="0.75"/>
+    <circle cx="800" cy="510" r="6" opacity="0.8"/>
+    <circle cx="1100" cy="330" r="6" opacity="0.85"/>
+  </g>
+
+  <g fill="#ffffff" fill-opacity="0.6" font-family="monospace" font-size="24" letter-spacing="4">
+    <text x="1010" y="300">PERFECT</text>
+    <text x="640" y="620">MODEL</text>
+    <text x="1240" y="886">PREDICTED</text>
+    <text x="150" y="220" transform="rotate(-90 150 220)">OBSERVED</text>
+  </g>
+</svg>

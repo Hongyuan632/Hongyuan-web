@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Diagram of a reproducible analytics pipeline">
+  <defs>
+    <linearGradient id="dp-bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#0e1117"/>
+      <stop offset="1" stop-color="#05060a"/>
+    </linearGradient>
+    <pattern id="dp-grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0 L0 0 0 80" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <marker id="dp-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#ffffff" fill-opacity="0.55"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#dp-bg)"/>
+  <rect x="80" y="120" width="1440" height="760" fill="url(#dp-grid)"/>
+
+  <g fill="#0b0d11" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.6">
+    <rect x="110" y="420" width="300" height="170" rx="6"/>
+    <rect x="500" y="420" width="300" height="170" rx="6"/>
+    <rect x="890" y="420" width="300" height="170" rx="6"/>
+    <rect x="1280" y="420" width="300" height="170" rx="6"/>
+  </g>
+
+  <g stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.6" marker-end="url(#dp-arrow)">
+    <line x1="416" y1="505" x2="486" y2="505"/>
+    <line x1="806" y1="505" x2="876" y2="505"/>
+    <line x1="1196" y1="505" x2="1266" y2="505"/>
+  </g>
+
+  <g fill="#ffffff" fill-opacity="0.78" font-family="monospace" font-size="26" letter-spacing="4">
+    <text x="140" y="486">RAW DATA</text>
+    <text x="530" y="486">CLEAN</text>
+    <text x="920" y="486">MODEL</text>
+    <text x="1310" y="486">REPORT</text>
+  </g>
+  <g fill="#ffffff" fill-opacity="0.42" font-family="monospace" font-size="20" letter-spacing="2">
+    <text x="140" y="530">CSV / SQL / API</text>
+    <text x="530" y="530">TYPES / MISSING</text>
+    <text x="920" y="530">FIT / VALIDATE</text>
+    <text x="1310" y="530">FIGURES / CODE</text>
+  </g>
+
+  <g fill="#ffffff" fill-opacity="0.5" font-family="monospace" font-size="22" letter-spacing="4">
+    <text x="110" y="250">ANALYTICS PIPELINE</text>
+    <text x="110" y="800">SEED = FIXED &#160;·&#160; DATA VERSION = PINNED &#160;·&#160; RUN = REPEATABLE</text>
+  </g>
+  <line x1="110" y1="276" x2="1470" y2="276" stroke="#ffffff" stroke-opacity="0.16"/>
+  <line x1="110" y1="760" x2="1470" y2="760" stroke="#ffffff" stroke-opacity="0.16"/>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Time series with a forecast and a widening confidence band">
+  <defs>
+    <linearGradient id="ts-bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#0e1117"/>
+      <stop offset="1" stop-color="#05060a"/>
+    </linearGradient>
+    <pattern id="ts-grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0 L0 0 0 80" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="ts-band" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#ts-bg)"/>
+  <rect x="150" y="150" width="1300" height="680" fill="url(#ts-grid)"/>
+
+  <g stroke="#ffffff" stroke-opacity="0.28" stroke-width="1">
+    <line x1="150" y1="830" x2="1450" y2="830"/>
+    <line x1="150" y1="830" x2="150" y2="150"/>
+  </g>
+
+  <path d="M960 440 L1450 250 L1450 560 L960 486 Z" fill="url(#ts-band)"/>
+
+  <path d="M150 700 L210 690 L270 660 L330 672 L390 640 L450 600 L510 616 L570 580 L630 556
+           L690 570 L750 520 L810 500 L870 516 L930 470 L960 462"
+        fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="2.6" stroke-linejoin="round"/>
+
+  <path d="M960 462 L1450 400" fill="none" stroke="#ffffff" stroke-opacity="0.6"
+        stroke-width="2.4" stroke-dasharray="12 8"/>
+  <path d="M960 440 L1450 250" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.4"/>
+  <path d="M960 486 L1450 560" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.4"/>
+
+  <line x1="960" y1="200" x2="960" y2="860" stroke="#ffffff" stroke-opacity="0.42"
+        stroke-width="1.2" stroke-dasharray="8 8"/>
+  <circle cx="960" cy="462" r="6" fill="#ffffff" opacity="0.85"/>
+
+  <g stroke="#ffffff" stroke-opacity="0.2" stroke-width="1">
+    <line x1="410" y1="830" x2="410" y2="842"/>
+    <line x1="670" y1="830" x2="670" y2="842"/>
+    <line x1="960" y1="830" x2="960" y2="842"/>
+    <line x1="1200" y1="830" x2="1200" y2="842"/>
+    <line x1="1450" y1="830" x2="1450" y2="842"/>
+  </g>
+
+  <g fill="#ffffff" fill-opacity="0.6" font-family="monospace" font-size="24" letter-spacing="4">
+    <text x="990" y="212">FORECAST</text>
+    <text x="1360" y="886">T</text>
+    <text x="112" y="180" transform="rotate(-90 112 180)">VALUE</text>
+  </g>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Diagram of a decision tree ensemble">
+  <defs>
+    <linearGradient id="tm-bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#0e1117"/>
+      <stop offset="1" stop-color="#05060a"/>
+    </linearGradient>
+    <pattern id="tm-grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0 L0 0 0 80" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#tm-bg)"/>
+  <rect x="120" y="120" width="1360" height="760" fill="url(#tm-grid)"/>
+
+  <g stroke="#ffffff" stroke-opacity="0.34" stroke-width="1.6">
+    <path d="M800 235 L520 425" fill="none"/>
+    <path d="M800 235 L1120 425" fill="none"/>
+    <path d="M520 535 L300 745" fill="none"/>
+    <path d="M520 535 L700 745" fill="none"/>
+    <path d="M1120 535 L940 745" fill="none"/>
+    <path d="M1120 535 L1340 745" fill="none"/>
+  </g>
+
+  <g fill="#0b0d11" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.6">
+    <rect x="650" y="125" width="300" height="110" rx="6"/>
+    <rect x="400" y="425" width="240" height="110" rx="6"/>
+    <rect x="1000" y="425" width="240" height="110" rx="6"/>
+    <rect x="190" y="745" width="220" height="100" rx="6"/>
+    <rect x="590" y="745" width="220" height="100" rx="6"/>
+    <rect x="830" y="745" width="220" height="100" rx="6"/>
+    <rect x="1230" y="745" width="220" height="100" rx="6"/>
+  </g>
+
+  <g fill="#ffffff" fill-opacity="0.72" font-family="monospace" font-size="26" letter-spacing="3">
+    <text x="686" y="176">n = 12,480</text>
+    <text x="686" y="210" fill-opacity="0.45" font-size="22">DEPTH 0</text>
+    <text x="430" y="476">x1 &lt;= 0.42</text>
+    <text x="430" y="510" fill-opacity="0.45" font-size="22">GAIN 0.31</text>
+    <text x="1030" y="476">x1 &gt; 0.42</text>
+    <text x="1030" y="510" fill-opacity="0.45" font-size="22">GAIN 0.28</text>
+    <text x="220" y="790" font-size="24">p = 0.08</text>
+    <text x="220" y="820" fill-opacity="0.45" font-size="20">n = 2,140</text>
+    <text x="620" y="790" font-size="24">p = 0.19</text>
+    <text x="620" y="820" fill-opacity="0.45" font-size="20">n = 3,860</text>
+    <text x="860" y="790" font-size="24">p = 0.44</text>
+    <text x="860" y="820" fill-opacity="0.45" font-size="20">n = 4,120</text>
+    <text x="1260" y="790" font-size="24">p = 0.61</text>
+    <text x="1260" y="820" fill-opacity="0.45" font-size="20">n = 2,360</text>
+  </g>
+</svg>

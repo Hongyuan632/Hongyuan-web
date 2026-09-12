@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Probability density with a shaded right tail">
+  <defs>
+    <linearGradient id="dt-bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#0e1117"/>
+      <stop offset="1" stop-color="#05060a"/>
+    </linearGradient>
+    <pattern id="dt-grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0 L0 0 0 80" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="dt-area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="dt-clip">
+      <path d="M150 830 C430 830 520 250 800 250 C1080 250 1180 830 1450 830 Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#dt-bg)"/>
+  <rect x="150" y="150" width="1300" height="680" fill="url(#dt-grid)"/>
+
+  <path d="M150 830 C430 830 520 250 800 250 C1080 250 1180 830 1450 830 Z" fill="url(#dt-area)"/>
+  <rect x="1150" y="150" width="300" height="680" fill="#ffffff" opacity="0.1" clip-path="url(#dt-clip)"/>
+
+  <path d="M150 830 C430 830 520 250 800 250 C1080 250 1180 830 1450 830"
+        fill="none" stroke="#ffffff" stroke-opacity="0.82" stroke-width="2.6"/>
+
+  <g stroke="#ffffff" stroke-width="1" stroke-dasharray="8 8">
+    <line x1="800" y1="250" x2="800" y2="880" stroke-opacity="0.34"/>
+    <line x1="1150" y1="300" x2="1150" y2="880" stroke-opacity="0.6"/>
+  </g>
+
+  <g stroke="#ffffff" stroke-opacity="0.28" stroke-width="1">
+    <line x1="150" y1="830" x2="1450" y2="830"/>
+    <line x1="150" y1="830" x2="150" y2="150"/>
+  </g>
+  <g stroke="#ffffff" stroke-opacity="0.22" stroke-width="1">
+    <line x1="410" y1="830" x2="410" y2="842"/>
+    <line x1="670" y1="830" x2="670" y2="842"/>
+    <line x1="930" y1="830" x2="930" y2="842"/>
+    <line x1="1190" y1="830" x2="1190" y2="842"/>
+    <line x1="1450" y1="830" x2="1450" y2="842"/>
+  </g>
+
+  <g fill="#ffffff" fill-opacity="0.6" font-family="monospace" font-size="24" letter-spacing="4">
+    <text x="760" y="200">MU</text>
+    <text x="1195" y="270">P95</text>
+    <text x="120" y="150" transform="rotate(-90 120 150)">DENSITY</text>
+    <text x="1360" y="886">LOSS</text>
+  </g>
+</svg>
