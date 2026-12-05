@@ -24,3 +24,7 @@ screenshots/
 
 # --- Logs ---
 *.log
+
+# --- Netlify ---
+.netlify/
+dist/
