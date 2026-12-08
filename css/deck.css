@@ -223,6 +223,17 @@ a { color: inherit; }
 .channels .card p.k { font-family: var(--mono); font-size: 17px; letter-spacing: .25em; color: var(--cyan); margin-bottom: 8px; }
 .channels .card a, .channels .card span.v { font-size: 28px; color: #fff; text-decoration: none; }
 
+/* 教育 / 项目卡片 */
+.card p.k { font-family: var(--mono); font-size: 17px; letter-spacing: .25em; color: var(--cyan); margin: 22px 0 6px; }
+.edu .deg { font-size: 26px; color: #fff; }
+.edu .tag { font-size: 20px; }
+.cols.top { align-items: stretch; flex: none; }
+.cols.top .card p, .cols.top .card li { font-size: 25px; }
+.stats.mini { margin-top: 40px; gap: 24px; }
+.stats.mini .stat b { font-size: 50px; white-space: nowrap; }
+.stats.mini .stat span { font-size: 19px; }
+.barrow { grid-template-columns: 90px 1fr 110px; }
+
 /* ============ 窄屏 / 竖屏：改为普通纵向滚动 ============ */
 body.flow { overflow: auto; height: auto; }
 body.flow #viewport { position: relative; display: block; }
@@ -267,4 +278,12 @@ body.flow .fig figcaption { font-size: 12px; }
 body.flow .mail { font-size: 26px; }
 body.flow .btn { font-size: 16px; }
 body.flow .channels .card a, body.flow .channels .card span.v { font-size: 18px; }
+body.flow .edu .deg { font-size: 17px; }
+body.flow .card p.k { font-size: 13px; }
+body.flow .stats.mini { grid-template-columns: repeat(3, 1fr); gap: 12px; }
+body.flow .stats.mini .stat b { font-size: 26px; }
+body.flow .barrow { grid-template-columns: 48px 1fr 60px; gap: 10px; font-size: 15px; }
+body.flow .barrow .b { height: 26px; }
 body.flow .mt2 { margin-top: 30px; }
+body.flow .barrow .b i { width: var(--w); }
+body.flow .cols.top .card p, body.flow .cols.top .card li { font-size: 15px; }

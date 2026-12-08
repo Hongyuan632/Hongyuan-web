@@ -23,7 +23,7 @@
   });
 
   // 目录
-  menu.innerHTML = '<h4>CONTENTS · PRESS M</h4>' + slides.map((s, i) =>
+  menu.innerHTML = '<h4>目录 · 按 M 开关</h4>' + slides.map((s, i) =>
     `<a href="#${s.id}"><span>${i + 1}</span>${s.dataset.title || s.id}</a>`).join('');
   const links = Array.from(menu.querySelectorAll('a'));
   links.forEach((a, i) => a.addEventListener('click', (e) => { e.preventDefault(); go(i); menu.classList.remove('open'); if (flow) slides[i].scrollIntoView({ behavior: 'smooth' }); }));
@@ -94,9 +94,9 @@
   document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
   document.querySelectorAll('[data-copy]').forEach((btn) => btn.addEventListener('click', async () => {
     const label = btn.querySelector('[data-copy-label]') || btn;
-    try { await navigator.clipboard.writeText(btn.dataset.copy); label.textContent = 'Copied ✓'; }
+    try { await navigator.clipboard.writeText(btn.dataset.copy); label.textContent = '已复制 ✓'; }
     catch (_) { label.textContent = btn.dataset.copy; }
-    setTimeout(() => { label.textContent = 'Copy email address'; }, 2000);
+    setTimeout(() => { label.textContent = '复制邮箱'; }, 2000);
   }));
 
   // 背景：数据粒子网络（尊重减少动效设置）

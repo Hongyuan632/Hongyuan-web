@@ -1,19 +1,19 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Fu Hongyuan — Actuarial Science &amp; Data Analytics</title>
-<meta name="description" content="Personal site of Fu Hongyuan. Actuarial science and data analytics: statistical modeling and inference, risk and loss distributions, machine learning and forecasting, reproducible data workflows.">
+<title>傅虹渊 · 复旦大学保险硕士</title>
+<meta name="description" content="傅虹渊的个人主页。复旦大学经济学院保险硕士在读，关注风险理论与精算建模、数据分析和 AI 辅助开发。项目：信用卡违约风险分层策略、AI 辅助开发实践、电商数据化运营。">
 <meta name="theme-color" content="#050816">
-<meta property="og:title" content="Fu Hongyuan — Actuarial Science &amp; Data Analytics">
-<meta property="og:description" content="Statistical modeling, risk and loss distributions, forecasting, and reproducible analytics.">
+<meta property="og:title" content="傅虹渊 · 复旦大学保险硕士">
+<meta property="og:description" content="风险建模、数据分析与 AI 辅助开发。">
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/deck.css">
 </head>
 <body>
-<a class="skip-link" href="#about">Skip to main content</a>
+<a class="skip-link" href="#education">跳到正文</a>
 <canvas id="bg" aria-hidden="true"></canvas>
 <div class="vignette" aria-hidden="true"></div>
 <div id="progress" aria-hidden="true"></div>
@@ -21,177 +21,165 @@
 <div id="viewport"><main id="stage">
 
 <!-- ============ 封面 ============ -->
-<section class="slide cover" id="home" data-title="Home">
-  <div class="kicker r">Actuarial Science · Data Analytics</div>
+<section class="slide cover" id="home" data-title="封面">
+  <div class="kicker r">Insurance · Risk · Data · AI</div>
   <h1 class="r"><span class="grad">傅虹渊</span></h1>
   <div class="name-en r">FU HONGYUAN</div>
-  <div class="sub r">I work where statistics meets real decisions — with models that hold up out of sample.</div>
+  <div class="sub r">复旦大学经济学院 · 保险硕士在读　|　风险建模 · 数据分析 · AI 辅助开发</div>
   <div class="chain r">
-    <span>Risk can be measured</span><span>Assumptions must be testable</span><span>A model's boundary matters</span><span>Results must reproduce</span>
+    <span>风险理论与精算建模</span><i>·</i><span>信用风险分层</span><i>·</i><span>数据分析</span><i>·</i><span>RAG 与 AI 工作流</span>
   </div>
   <div class="status r">
-    <span class="pill"><i class="dot" aria-hidden="true"></i><b>Open to 2026 internships &amp; full-time</b></span>
-    <span class="pill">Shanghai · 31.23°N 121.47°E</span>
+    <span class="pill"><i class="dot" aria-hidden="true"></i><b>复旦大学 2026 – 2028</b></span>
+    <span class="pill">上海 · 31.23°N 121.47°E</span>
     <span class="pill mono" data-clock>UTC+08:00 —:—:—</span>
   </div>
-  <div class="hint r muted">← → or swipe to navigate　·　M contents　·　F fullscreen</div>
+  <div class="hint r muted">← → 或滑动翻页　·　M 目录　·　F 全屏</div>
 </section>
 
 <!-- ============ 路线图 ============ -->
-<section class="slide" id="overview" data-title="Overview">
-  <div class="kicker r">Overview</div>
-  <h2 class="title r">What you'll find here</h2>
+<section class="slide" id="overview" data-title="路线图">
+  <div class="kicker r">Roadmap</div>
+  <h2 class="title r">一页看完我的经历</h2>
   <div class="timeline">
-    <div class="tl r"><span class="y">01</span><a href="#about"><h4>About</h4></a><p>Profile<br>How I work</p></div>
-    <div class="tl r"><span class="y">02</span><a href="#research"><h4>Research</h4></a><p>Four directions<br>One method</p></div>
-    <div class="tl r"><span class="y">03</span><a href="#projects"><h4>Projects</h4></a><p>Premier League<br>Bayesian Gaokao</p></div>
-    <div class="tl r"><span class="y">04</span><a href="#skills"><h4>Skills</h4></a><p>Python · R · SQL<br>Statistics · ML</p></div>
-    <div class="tl r"><span class="y">05</span><a href="#contact"><h4>Contact</h4></a><p>Email · Phone<br>Reply in 24h</p></div>
-    <div class="tl r"><span class="y">2026</span><h4>Next</h4><p>Internships<br>Full-time roles</p></div>
+    <div class="tl r"><span class="y">2019 → 2023</span><a href="#education"><h4>中国农业大学</h4></a><p>国际经济与贸易 学士<br>专业排名前 15%</p></div>
+    <div class="tl r"><span class="y">实训</span><a href="#p03"><h4>电商数据化运营</h4></a><p>旅行箱类目分析<br>Wish 跨境实训</p></div>
+    <div class="tl r"><span class="y">2026 →</span><a href="#education"><h4>复旦大学</h4></a><p>经济学院<br>保险硕士</p></div>
+    <div class="tl r"><span class="y">项目</span><a href="#p01"><h4>信用卡违约分层</h4></a><p>3 万名持卡人<br>通过 / 复核 / 暂缓</p></div>
+    <div class="tl r"><span class="y">实践</span><a href="#p02"><h4>AI 辅助开发</h4></a><p>个人网站 · RAG<br>CLAUDE.md / Skill</p></div>
+    <div class="tl r"><span class="y">联系</span><a href="#contact"><h4>找到我</h4></a><p>邮箱 · 电话<br>上海</p></div>
   </div>
-  <div class="story r mt2"><span class="st">One method throughout</span><b>Define the metric</b> → <b>build the model</b> → <b>test it out of sample</b> → <b>report with uncertainty</b>. More than novelty, I care whether a model is honest.</div>
+  <div class="story r mt2"><span class="st">贯穿始终的做法</span>先把问题拆清楚，<b>数据留在本地由代码处理</b>，结论要能<b>复现、能核对出处</b>；反复出现的规则写下来，让下一次不用再说一遍。</div>
 </section>
 
-<!-- ============ 01 About ============ -->
-<section class="slide about" id="about" data-title="01 · About">
-  <div class="kicker r">01 · Profile</div>
-  <h2 class="title r">I care about the things that <span class="grad">have to be verified</span></h2>
-  <div class="cols">
-    <div class="gap">
-      <p class="lead r">I turn vague questions into estimable statistical models, then test whether they hold out of sample: demand and sales forecasting, customer churn and lifetime, credit and market risk.</p>
-      <p class="lead r">My training leans on probability and statistics — stochastic processes, regression and GLMs, survival analysis, time series — with <b>Python</b> and <b>R</b>, and <b>SQL</b> for extraction and consistent definitions.</p>
-      <div class="quote r">"A result I can't reproduce a second time doesn't go into a report."<span class="src">Data versions, definitions, random seeds and code kept together with the conclusion.</span></div>
-    </div>
-    <figure class="fig r"><img src="assets/img/distribution-tail.svg" alt="Density curve with a shaded tail"><figcaption>FIGURE 01 / DISTRIBUTION &amp; TAIL RISK</figcaption></figure>
-  </div>
-  <div class="stats4">
-    <div class="stat r"><b>4</b><span>Research directions</span></div>
-    <div class="stat r"><b>5</b><span>Skill modules</span></div>
-    <div class="stat r"><b>3</b><span>Core languages · Python · R · SQL</span></div>
-    <div class="stat r"><b>2026</b><span>Open to internships &amp; full-time</span></div>
+<!-- ============ 01 教育经历 ============ -->
+<section class="slide" id="education" data-title="01 · 教育经历">
+  <div class="kicker r">01 · Education</div>
+  <h2 class="title r">教育经历</h2>
+  <div class="cols c2e top">
+    <article class="card edu r">
+      <span class="tag">2026.08 – 2028.06</span>
+      <div class="icon">🎓</div>
+      <h3>复旦大学 · 经济学院</h3>
+      <p class="deg">保险硕士</p>
+      <p class="k">相关课程</p>
+      <ul class="tags"><li>人工智能与数据分析</li><li>风险理论与精算建模</li><li>风险管理研究</li><li>经济学（CM1）</li></ul>
+    </article>
+    <article class="card edu r">
+      <span class="tag">2019.09 – 2023.06</span>
+      <div class="icon">🌾</div>
+      <h3>中国农业大学 · 经济管理学院</h3>
+      <p class="deg">国际经济与贸易 学士　<span class="hl">专业排名前 15%</span></p>
+      <p class="k">主要课程</p>
+      <ul class="tags"><li>概率论与数理统计</li><li>线性代数</li><li>数学建模</li><li>应用统计</li><li>计量经济学</li><li>博弈论</li><li>国际金融学</li><li>Python 程序设计</li></ul>
+      <p class="k">毕业论文</p>
+      <p>中国对日本水产品出口贸易影响因素分析——基于 CMS 模型</p>
+    </article>
   </div>
 </section>
 
-<!-- ============ 02 Research ============ -->
-<section class="slide chapter" id="research" data-title="02 · Research">
+<!-- ============ 02 项目经历 ============ -->
+<section class="slide chapter" id="projects" data-title="02 · 项目经历">
   <div class="cnum r" aria-hidden="true">02</div>
-  <div class="kicker r">Research · What I work on</div>
-  <h1 class="r">Four directions, <span class="grad">one method</span></h1>
-  <div class="sub r">Define the metric, then test the model.</div>
-  <div class="chain r"><span>Statistical Modeling</span><span>Risk &amp; Actuarial</span><span>ML &amp; Forecasting</span><span>Data Engineering &amp; Viz</span></div>
+  <div class="kicker r">Projects</div>
+  <h1 class="r">项目经历</h1>
+  <div class="sub r">从风险建模，到 AI 辅助开发，再到电商数据分析。</div>
+  <div class="chain r"><span>P-01 · 信用卡违约风险分层策略</span><span>P-02 · AI 辅助开发实践</span><span>P-03 · 电商数据化运营与跨境电商实训</span></div>
 </section>
 
-<section class="slide" id="research-areas" data-title="Research directions">
-  <div class="kicker r">02 · Research</div>
-  <h2 class="title r">Research directions</h2>
-  <div class="grid4">
-    <article class="card rcard r">
-      <div class="thumb"><img src="assets/img/regression-scatter.svg" alt="" loading="lazy"></div>
-      <div><span class="tag">01</span><h3>Statistical Modeling &amp; Inference</h3><p>Regression and GLMs, time series and survival analysis. How estimators behave in small samples and heavy tails, and whether the intervals are honest.</p></div>
-    </article>
-    <article class="card rcard r">
-      <div class="thumb"><img src="assets/img/distribution-tail.svg" alt="" loading="lazy"></div>
-      <div><span class="tag">02</span><h3>Risk &amp; Actuarial Science</h3><p>Loss distribution fitting, reserving and pricing. Turning "worst case" from an adjective into quantiles, tail indices and confidence intervals.</p></div>
-    </article>
-    <article class="card rcard r">
-      <div class="thumb"><img src="assets/img/tree-model.svg" alt="" loading="lazy"></div>
-      <div><span class="tag">03</span><h3>Machine Learning &amp; Forecasting</h3><p>Feature engineering, tree models and regularization, with strict cross-validation. Model complexity has to be justified by the data.</p></div>
-    </article>
-    <article class="card rcard r">
-      <div class="thumb"><img src="assets/img/data-pipeline.svg" alt="" loading="lazy"></div>
-      <div><span class="tag">04</span><h3>Data Engineering &amp; Visualization</h3><p>Reproducible pipelines from extraction to consistent definitions; figures a decision-maker can read, with uncertainty shown.</p></div>
-    </article>
-  </div>
-</section>
-
-<!-- ============ 03 Projects ============ -->
-<section class="slide chapter" id="projects" data-title="03 · Projects">
-  <div class="cnum r" aria-hidden="true">03</div>
-  <div class="kicker r">Projects · Selected work</div>
-  <h1 class="r">From data to a <span class="grad2">testable answer</span></h1>
-  <div class="sub r">Code and details available on request.</div>
-  <div class="chain r"><span>P-01 · Premier League Championship Prediction</span><span>P-02 · Bayesian College Application Prediction</span></div>
-</section>
-
-<section class="slide proj" id="p01" data-title="P-01 · Premier League">
-  <div class="kicker r"><span class="yr">P-01</span> · Python · pandas · Football data</div>
-  <h2 class="title r">Premier League Championship Prediction</h2>
+<section class="slide" id="p01" data-title="P-01 · 信用卡违约分层">
+  <div class="kicker r"><span class="yr">P-01</span> · 信用风险 · 分层策略</div>
+  <h2 class="title r">信用卡违约风险分层策略</h2>
   <div class="cols">
     <div class="gap">
-      <p class="lead r">Processing <b>five seasons</b> of English Premier League historical data with pandas, then predicting the champion of the following season.</p>
+      <p class="lead r">人工复核名额有限（约 <b>30%</b>）。基于 <b>3 万名持卡人</b>的账单与还款数据预测违约风险，把客户分为<b>通过、复核、暂缓</b>三档，让复核资源集中在高风险客户身上。</p>
       <div class="card r">
-        <h3>Pipeline</h3>
-        <ul><li>Data cleaning across seasons</li><li>Team-level features</li><li>Season-by-season backtest</li></ul>
-        <ul class="tags"><li>Python</li><li>pandas</li><li>Time series</li><li>Prediction</li></ul>
+        <h3>结果与取舍</h3>
+        <p>三档违约率区分明显。复核率 <b>30.4%</b>，略超预设上限，并据此分析了阈值调整的取舍。</p>
       </div>
     </div>
-    <figure class="fig r"><img src="assets/img/time-series.svg" alt="Season-by-season forecast chart with a confidence band"><figcaption>P-01 / FORECAST WITH CONFIDENCE BAND</figcaption></figure>
+    <div class="card r">
+      <p class="k">各档违约率</p>
+      <div class="bars">
+        <div class="barrow"><span>通过</span><div class="b"><i style="--w:9.7%;background:linear-gradient(90deg,var(--green),#6ee7b7)"></i></div><span class="v">9.7%</span></div>
+        <div class="barrow"><span>复核</span><div class="b"><i style="--w:25.1%;background:linear-gradient(90deg,var(--amber),#fde68a)"></i></div><span class="v">25.1%</span></div>
+        <div class="barrow"><span>暂缓</span><div class="b"><i style="--w:62.4%;background:linear-gradient(90deg,var(--pink),#fb7185)"></i></div><span class="v">62.4%</span></div>
+      </div>
+      <div class="stats mini">
+        <div class="stat"><b>3万</b><span>持卡人样本</span></div>
+        <div class="stat"><b>~30%</b><span>复核名额上限</span></div>
+        <div class="stat"><b>30.4%</b><span>实际复核率</span></div>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="slide proj" id="p02" data-title="P-02 · Bayesian Gaokao">
-  <div class="kicker r"><span class="yr">P-02</span> · Bayesian inference · Admissions data</div>
-  <h2 class="title r">Bayesian College Application Prediction</h2>
-  <div class="cols">
-    <div class="gap">
-      <p class="lead r">Applying Bayesian methods to historical admission data to improve university and major recommendations for the <b>Chinese Gaokao</b>.</p>
-      <div class="card r">
-        <h3>Approach</h3>
-        <ul><li>Prior information combined with observed score distributions</li><li>Recommendations as probabilities</li><li>Evaluated by calibration</li></ul>
-        <ul class="tags"><li>Bayesian inference</li><li>Admissions data</li><li>Gaokao</li><li>Recommendation</li></ul>
-      </div>
-    </div>
-    <figure class="fig r"><img src="assets/img/calibration-curve.svg" alt="Calibration curve against a perfect-calibration reference line"><figcaption>P-02 / PROBABILITY CALIBRATION</figcaption></figure>
-  </div>
-</section>
-
-<!-- ============ 04 Skills ============ -->
-<section class="slide" id="skills" data-title="04 · Skills &amp; Tools">
-  <div class="kicker r">04 · What I use</div>
-  <h2 class="title r">Skills &amp; Tools</h2>
+<section class="slide" id="p02" data-title="P-02 · AI 辅助开发">
+  <div class="kicker r"><span class="yr">P-02</span> · Claude Code / Codex · RAG · Git</div>
+  <h2 class="title r">AI 辅助开发实践</h2>
   <div class="news">
-    <article class="card r"><span class="tag">01</span><div class="icon">⌨️</div><h3>Programming &amp; Data</h3><p>Python (pandas, NumPy), R and SQL; virtual environments and Git to keep the pipeline separate from one-off scripts.</p><ul class="tags"><li>Python</li><li>R</li><li>SQL</li></ul></article>
-    <article class="card r"><span class="tag">02</span><div class="icon">📈</div><h3>Statistics &amp; Modeling</h3><p>Regression and GLMs, time series, survival analysis; emphasis on interval estimates, assumptions and robustness checks.</p><ul class="tags"><li>GLM</li><li>Time series</li><li>Survival</li></ul></article>
-    <article class="card r"><span class="tag">03</span><div class="icon">🌲</div><h3>Machine Learning</h3><p>Tree ensembles, regularization, cross-validation and probability calibration; interpretability weighted as heavily as accuracy.</p><ul class="tags"><li>Ensembles</li><li>CV</li><li>Calibration</li></ul></article>
-    <article class="card r"><span class="tag">04</span><div class="icon">🛡️</div><h3>Actuarial &amp; Financial Math</h3><p>Interest theory, loss distributions, reserving and pricing frameworks, with a focus on tail risk and extreme events.</p><ul class="tags"><li>Loss dist.</li><li>Reserving</li><li>Tail risk</li></ul></article>
-    <article class="card r"><span class="tag">05</span><div class="icon">📊</div><h3>Visualization &amp; Reporting</h3><p>Matplotlib, ggplot2 and Tableau; reproducible reports in LaTeX and Markdown, with uncertainty shown on the chart.</p><ul class="tags"><li>Matplotlib</li><li>ggplot2</li><li>LaTeX</li></ul></article>
-    <article class="card r"><span class="tag">2026</span><div class="icon">🎯</div><h3>Looking for</h3><p>Internships, full-time roles and research collaboration in actuarial science, risk and data analytics.</p><ul class="tags"><li>Internship</li><li>Full-time</li><li>Research</li></ul></article>
+    <article class="card r"><span class="tag">开发</span><div class="icon">🛠️</div><h3>个人网站与违约建模</h3><p>用 Claude Code / Codex 完成个人网站（HTML/CSS/JS）和信用卡违约建模的代码实现。我负责需求拆解、方案设计与结果校验，AI 负责代码生成与调试，Git 管理版本。</p></article>
+    <article class="card r"><span class="tag">可复现</span><div class="icon">🔒</div><h3>数据留在本地</h3><p>原始数据留在本地由代码处理，只把汇总结果交给模型，保证数字可复现。</p></article>
+    <article class="card r"><span class="tag">规则沉淀</span><div class="icon">📌</div><h3>CLAUDE.md / Skill</h3><p>把反复纠正的规则写入 CLAUDE.md / Skill 自动加载，解决重复说明、输出口径不一致的问题。</p></article>
+    <article class="card r"><span class="tag">RAG</span><div class="icon">📚</div><h3>论文文献检索</h3><p>撰写论文时参考文献 13 篇。搭建 RAG 流程：PDF 切块向量化，按问题检索相关段落并标注出处，解决上下文过长、引用难以核对的问题。</p></article>
+    <article class="card r"><span class="tag">学习</span><div class="icon">🧭</div><h3>借助 AI 高效学习</h3><p>形成借助 AI 高效学习的方法，能快速掌握新知识和新工具，同时注重把知识转化为自己的理解。</p></article>
+    <article class="card r"><span class="tag">工具</span><div class="icon">🧰</div><h3>用到的工具</h3><ul class="tags"><li>Claude Code</li><li>Codex</li><li>Chroma</li><li>Streamlit</li><li>Git / GitHub</li></ul></article>
   </div>
 </section>
 
-<!-- ============ 05 Contact ============ -->
-<section class="slide cover" id="contact" data-title="05 · Contact">
-  <div class="kicker r">05 · Get in touch</div>
-  <h2 class="title r">Email — the direct route</h2>
+<section class="slide" id="p03" data-title="P-03 · 电商数据化运营">
+  <div class="kicker r"><span class="yr">P-03</span> · Excel · 竞品分析 · 跨境电商</div>
+  <h2 class="title r">电商数据化运营与跨境电商实训</h2>
+  <div class="cols c3 top">
+    <article class="card r"><div class="icon">🧳</div><h3>市场分析</h3><p>对旅行箱类目做数据化市场分析并输出营销方案；跨境实训中以 Wish 商家身份完成选品、定价、上架与 ERP SKU 配对。</p></article>
+    <article class="card r"><div class="icon">🔎</div><h3>找出潜力商品</h3><p>用 Excel 清洗函数、XLOOKUP、COUNTIFS / SUMIFS 与数据透视表整理竞品数据，找出<b>搜索量高、成交低</b>的潜力商品，在实训报告中提出集中向这些商品投放营销工具。</p><ul class="tags"><li>XLOOKUP</li><li>COUNTIFS / SUMIFS</li><li>数据透视表</li></ul></article>
+    <article class="card r"><div class="icon">🌏</div><h3>收获</h3><p>熟悉了电商数据分析的基本思路和常用工具，了解跨境电商的主要运营模式，对电商出海业务有浓厚兴趣。</p></article>
+  </div>
+</section>
+
+<!-- ============ 03 技能 ============ -->
+<section class="slide" id="skills" data-title="03 · 技能">
+  <div class="kicker r">03 · Skills</div>
+  <h2 class="title r">技能</h2>
+  <div class="cols c3 top">
+    <article class="card r"><div class="icon">🤖</div><h3>AI 工具与应用</h3><ul><li>Claude Code / Codex 辅助开发</li><li>RAG 知识库搭建（Chroma、Streamlit）</li><li>Prompt 工程与上下文管理</li><li>CLAUDE.md / Skill 工作流沉淀</li><li>Git / GitHub</li></ul></article>
+    <article class="card r"><div class="icon">📊</div><h3>数据分析</h3><ul><li>Excel：XLOOKUP、COUNTIFS / SUMIFS、清洗函数、数据透视表</li><li>SQL：多表关联查询</li><li>Python 程序设计</li><li>概率统计、计量经济学</li></ul></article>
+    <article class="card r"><div class="icon">🌐</div><h3>语言</h3><ul><li>英语 PTE Academic 64 分</li><li>能够阅读英文专业资料</li></ul></article>
+  </div>
+</section>
+
+<!-- ============ 04 联系 ============ -->
+<section class="slide cover" id="contact" data-title="04 · 联系方式">
+  <div class="kicker r">04 · Contact</div>
+  <h2 class="title r">联系我</h2>
   <a class="mail grad r" href="mailto:26210680319@m.fudan.edu.cn">26210680319@m.fudan.edu.cn</a>
   <div class="contact-row r">
-    <button class="btn" type="button" data-copy="26210680319@m.fudan.edu.cn"><span data-copy-label>Copy email address</span></button>
-    <a class="btn" href="mailto:26210680319@m.fudan.edu.cn?subject=Hello%20Hongyuan">Write an email</a>
-    <span class="muted" style="font-size:20px">Usually reply within 24 hours</span>
+    <button class="btn" type="button" data-copy="26210680319@m.fudan.edu.cn"><span data-copy-label>复制邮箱</span></button>
+    <a class="btn" href="mailto:26210680319@m.fudan.edu.cn">写邮件</a>
   </div>
   <div class="channels">
-    <div class="card r"><p class="k">PHONE</p><a href="tel:+8619993888006">19993888006</a></div>
-    <div class="card r"><p class="k">EMAIL</p><a href="mailto:26210680319@m.fudan.edu.cn">26210680319@m.fudan.edu.cn</a></div>
-    <div class="card r"><p class="k">BASED IN</p><span class="v">Shanghai, China — GMT+8</span></div>
+    <div class="card r"><p class="k">电话</p><a href="tel:+8619993888006">19993888006</a></div>
+    <div class="card r"><p class="k">邮箱</p><a href="mailto:26210680319@m.fudan.edu.cn">26210680319@m.fudan.edu.cn</a></div>
+    <div class="card r"><p class="k">所在地</p><span class="v">上海 · 复旦大学</span></div>
   </div>
 </section>
 
 <!-- ============ 结尾 ============ -->
-<section class="slide cover" id="end" data-title="Thanks">
-  <div class="kicker r">Fu Hongyuan · Personal site</div>
-  <h1 class="r"><span class="grad">Thank you</span></h1>
-  <div class="quote r" style="margin-top:50px">"Turn uncertainty into distributions, and distributions into conclusions that can be tested."</div>
-  <div class="r muted" style="margin-top:60px;font-size:20px">© <span data-year>2026</span> Fu Hongyuan　·　Designed &amp; built from scratch　·　<a href="#home">Back to start</a></div>
+<section class="slide cover" id="end" data-title="谢谢">
+  <div class="kicker r">Fu Hongyuan · 个人主页</div>
+  <h1 class="r"><span class="grad">谢谢观看</span></h1>
+  <div class="sub r">欢迎联系交流。</div>
+  <div class="r muted" style="margin-top:60px;font-size:20px">© <span data-year>2026</span> 傅虹渊　·　<a href="#home">回到开头</a></div>
 </section>
 
 </main></div>
 
-<div id="menu" aria-label="Contents"></div>
+<div id="menu" aria-label="目录"></div>
 <div id="hud">
-  <button id="menuBtn" type="button" title="Contents (M)">☰ Contents</button>
-  <button id="prevBtn" class="nav" type="button" title="Previous (←)">←</button>
-  <button id="nextBtn" class="nav" type="button" title="Next (→)">→</button>
-  <button id="fsBtn" class="nav" type="button" title="Fullscreen (F)">⛶</button>
+  <button id="menuBtn" type="button" title="目录 (M)">☰ 目录</button>
+  <button id="prevBtn" class="nav" type="button" title="上一页 (←)">←</button>
+  <button id="nextBtn" class="nav" type="button" title="下一页 (→)">→</button>
+  <button id="fsBtn" class="nav" type="button" title="全屏 (F)">⛶</button>
   <span class="sect" id="sect"></span>
   <span class="count" id="count"></span>
 </div>
